@@ -1,0 +1,21 @@
+[
+  {
+    "created_at": "2026-12-25T20:40:03.182533Z",
+    "display_name": "Seedream 5.0 Flash",
+    "id": "a2b70b7c-40c1-43e2-b7b8-f26f8984d0d0",
+    "job_type": "seedream_5_0_flash",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3NypjbPNLTuztbOJIAjPFBDw2mR/hf_20261225_204003_a2b70b7c-40c1-43e2-b7b8-f26f8984d0d0_min.webp",
+    "params": {
+      "aspect_ratio": "3:4",
+      "batch_size": 1,
+      "height": 2368,
+      "medias": [],
+      "prompt": "A single horned Hannya Noh mask, front view, aged ivory and bronze-brown gesso with fine crackle, long curving horns, isolated on a completely plain, flat, empty pale ivory paper background with nothing else in the image. Antique Japanese woodblock print and Edo-period book illustration, fine sumi ink linework, delicate hand-cut line texture, restrained palette of aged parchment, warm ivory, antique beige, soft sepia, muted brown, charcoal and ink black, absolutely no red and no bright colors, aged archival paper with subtle foxing, museum-quality plate, no text, no calligraphy, no letters, no signature, no seals, no stamps, no watermark, no frame, no border",
+      "resolution": "2k",
+      "seed": 892221,
+      "width": 1776
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3NypjbPNLTuztbOJIAjPFBDw2mR/hf_20261225_204003_a2b70b7c-40c1-43e2-b7b8-f26f8984d0d0.png",
+    "status": "completed"
+  }
+]

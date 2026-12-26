@@ -1,0 +1,21 @@
+[
+  {
+    "created_at": "2026-12-25T20:41:28.133656Z",
+    "display_name": "Seedream 5.0 Flash",
+    "id": "3eb4d737-0b06-473f-9464-6e130f645b41",
+    "job_type": "seedream_5_0_flash",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3NypjbPNLTuztbOJIAjPFBDw2mR/hf_20261225_204128_3eb4d737-0b06-473f-9464-6e130f645b41_min.webp",
+    "params": {
+      "aspect_ratio": "21:9",
+      "batch_size": 1,
+      "height": 1344,
+      "medias": [],
+      "prompt": "An emakimono handscroll panorama: a small procession of mounted samurai and foot retainers crossing an arched wooden bridge over a river, pines and thatched roofs, scenes separated by flat stylised kasumi cloud bands, wide and airy. Antique Japanese woodblock print and Edo-period book illustration, fine sumi ink linework, delicate hand-cut line texture, restrained palette of aged parchment, warm ivory, antique beige, soft sepia, muted brown, charcoal and ink black, absolutely no red and no bright colors, aged archival paper with subtle foxing, museum-quality plate, no text, no calligraphy, no letters, no signature, no seals, no stamps, no watermark, no frame, no border",
+      "resolution": "2k",
+      "seed": 352604,
+      "width": 3136
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3NypjbPNLTuztbOJIAjPFBDw2mR/hf_20261225_204128_3eb4d737-0b06-473f-9464-6e130f645b41.png",
+    "status": "completed"
+  }
+]

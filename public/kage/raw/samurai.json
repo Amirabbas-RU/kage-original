@@ -1,0 +1,21 @@
+[
+  {
+    "created_at": "2026-12-25T20:38:56.707458Z",
+    "display_name": "Seedream 5.0 Flash",
+    "id": "b2f61624-2518-4347-ad1a-41d4e35267db",
+    "job_type": "seedream_5_0_flash",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3NypjbPNLTuztbOJIAjPFBDw2mR/hf_20261225_203856_b2f61624-2518-4347-ad1a-41d4e35267db_min.webp",
+    "params": {
+      "aspect_ratio": "2:3",
+      "batch_size": 1,
+      "height": 2496,
+      "medias": [],
+      "prompt": "A single full-length standing samurai warrior in ornate o-yoroi lamellar armour, kabuto helmet with a crescent crest, menpo half face mask, both hands resting on the hilt of a sheathed katana held upright before him, three-quarter view, calm and commanding, long cloth sashes stirring in the wind, the complete figure from helmet to feet, correct anatomy, isolated on a completely plain, flat, empty pale ivory paper background with nothing else in the image. Antique Japanese woodblock print and Edo-period book illustration, fine sumi ink linework, delicate hand-cut line texture, restrained palette of aged parchment, warm ivory, antique beige, soft sepia, muted brown, charcoal and ink black, absolutely no red and no bright colors, aged archival paper with subtle foxing, museum-quality plate, no text, no calligraphy, no letters, no signature, no seals, no stamps, no watermark, no frame, no border",
+      "resolution": "2k",
+      "seed": 869638,
+      "width": 1664
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3NypjbPNLTuztbOJIAjPFBDw2mR/hf_20261225_203856_b2f61624-2518-4347-ad1a-41d4e35267db.png",
+    "status": "completed"
+  }
+]
